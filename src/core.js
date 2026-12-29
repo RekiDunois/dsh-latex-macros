@@ -1,4 +1,5 @@
 import katex from 'katex';
+export { parseLatexMacros, SUPPORTED_DEFINITIONS } from './parser.js';
 export function parseMacros(json) {
   const value = JSON.parse(json || '{}');
   if (!value || Array.isArray(value) || typeof value !== 'object') throw new Error('宏必须是 JSON 对象');
